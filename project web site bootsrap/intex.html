@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+<!--nav-->
+<nav class="navbar navbar-expand-lg bg-body-tertiary" id="nav">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Epic Games</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#games">Games</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Categories
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Categories</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+    
+  <!--photos-->
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://images.augustman.com/wp-content/uploads/sites/6/2024/08/21121108/squid-game-m.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://ichef.bbci.co.uk/news/1536/cpsprodpb/13729/production/_112375697_1331db7a-17c0-4401-8cac-6a2309ff49b6.jpg.webp" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ4qjXWm3VJwIXOK_q7S7D0P7pNCPp92ArZQ&s" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!--card-->
+ <br>
+ <div class="container" id="games">
+   <div class="row">
+  <div class="col-4"><div class="card" style="width: 18rem;">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059520/37f833ca5bd3d5c3eec2b411131f3e00f580bbe7/header.jpg?t=1762963192" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">F1® 25</h5>
+      <p class="card-text">Leave your mark on the world of racing in F1® 25, the official video game of the 2025 FIA Formula One World Championship™</p>
+      <h5 class="card-title text-danger">₹ 1,999</h5>
+      <a href="#" class="btn btn-primary">Buy now</a>
+    </div>
+  </div></div>
+  <div class="col-4"><div class="card" style="width: 18rem;">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1746471508" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">
+        Buy Forza Horizon 5</h5>
+      <p class="card-text">Explore the vibrant open world landscapes of Mexico with limitless, fun driving action in the world’s greatest cars.</p>
+      <h5 class="card-title text-danger">₹ 2,749</h5>
+      <a href="#" class="btn btn-primary">Buy now</a>
+    </div>
+  </div></div>
+  <div class="col-4"><div class="card" style="width: 18rem;">
+    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1765479644" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">GTAV</h5>
+      <p class="card-text">
+        THIS GAME MAY CONTAIN CONTENT NOT APPROPRIATE FOR ALL AGES,
+    </p>
+    <br>
+        <h5 class="card-title text-danger">₹ 749</h5>
+      <a href="#" class="btn btn-primary">Buy now</a>
+    </div>
+  </div></div>
+   </div>
+   <BR></BR>
+   <div class="row">
+    <div class="col-4"><div class="card" style="width: 18rem;">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1765821591" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">BeamNG.drive</h5>
+          <p class="card-text">A dynamic soft-body physics vehicle simulator capable of doing just about anything.</p><br>
+          <h5 class="card-title text-danger">₹ 1,499</h5>
+          <a href="#" class="btn btn-primary">Buy now</a>
+        </div></div> </div>
+    <div class="col-4"><div class="card" style="width: 18rem;">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1754692865" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Stardew Valley</h5>
+          <p class="card-text">You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins,™</p>
+          <h5 class="card-title text-danger">₹ 1,999</h5>
+          <a href="#" class="btn btn-primary">Buy now</a>
+        </div></div> </div>
+    <div class="col-4"><div class="card" style="width: 18rem;">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1765797265" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">EA SPORTS FC™ 26</h5>
+          <p class="card-text">The Club is Yours in EA SPORTS FC™ 26. Play your way with an overhauled gameplay experience powered by community feedback</p>
+          <h5 class="card-title text-danger">₹ 3,749</h5>
+          <a href="#" class="btn btn-primary">Buy now</a>
+        </div></div> </div>
+   </div>
+ </div>
+ <br>
+<!--end-->
+<div class="container-fluid" id="end">
+    <div class="row">
+        <div class="col-6">
+            <h1>Location </h1>
+            <h2>Epic games</h1>
+            <h4>bangalore </h4>
+            <h4>India</h4>
+            <p>telep:99780987</p>
+            <p>Gmail:epic@gmail.com</p>
+        </div>
+        <div class="col-6"></div>
+    </div>
+   
+</div>
+ <!--bootstrap-->
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="/bootstrap-5.3.8-dist/js/bootstrap.js"></script>     
+</body>
+</html>
+
+    
